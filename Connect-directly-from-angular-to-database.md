@@ -1,3 +1,9 @@
+# It is maybe possible but it is NONSENCE !!!!!!!!!!!!!!!
+
+# We have to prepare web API on server 
+
+***
+
 https://www.reddit.com/r/webdev/comments/407uva/how_do_i_connect_angularjs_to_a_sql_database/
 
 
