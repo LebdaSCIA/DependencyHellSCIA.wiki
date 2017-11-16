@@ -1,10 +1,10 @@
-SHIP IT PREPARATION											
+**SHIP IT PREPARATION	**										
 											
 1) Install Node.js											
 simple and efficient runtime for server-side applications written in JavaScript. Node.js is based											
 on the JavaScript engine used in the Chrome browser and provides an API for executing JavaScript code											
 outside of the browser environment											
-https://nodejs.org											
+**https://nodejs.org	**										
 																					
 2)Update NPM(Node packeg manager)											
 NPM takes care of downloading											
