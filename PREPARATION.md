@@ -26,10 +26,12 @@ https://code.visualstudio.com/
 																			
 5) Source code											
 https://github.com/LebdaSCIA/DependencyHellSCIA											
-I recomend	https://desktop.github.com/										
+I recomend	https://desktop.github.com/	
+
+SEE
+https://docs.google.com/spreadsheets/d/1whfDiBFiQoWA-suHY35PNqmbg4cxg3Y0_er1DbDwM_I/edit#gid=0									
 											
-											
-											
+																				
 											
 											
 											
