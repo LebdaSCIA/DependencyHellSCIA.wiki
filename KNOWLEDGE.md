@@ -1,1 +1,3 @@
 # TYPESCRIPT
+
+https://www.typescriptlang.org/docs/handbook/classes.html
