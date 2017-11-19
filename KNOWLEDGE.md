@@ -1,5 +1,4 @@
-![Angular MVC](https://docs.google.com/drawings/d/1_6mKY53_05y1GAJL_doZifx1j8enQEtA9vELGAsIBs4/edit?usp=sharing)
-
+[https://docs.google.com/drawings/d/1aZ5dP3oI0QNflIepwVEX0gc0VrtXp877jTJNWtV3Tho/edit?usp=sharing](Angular MVC)
 
 # TYPESCRIPT
 
