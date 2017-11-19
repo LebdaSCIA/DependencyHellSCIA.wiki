@@ -1,4 +1,4 @@
-![](https://drive.google.com/open?id=1_6mKY53_05y1GAJL_doZifx1j8enQEtA9vELGAsIBs4)
+![Angular MVC](https://docs.google.com/drawings/d/1_6mKY53_05y1GAJL_doZifx1j8enQEtA9vELGAsIBs4/edit?usp=sharing)
 
 
 # TYPESCRIPT
