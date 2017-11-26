@@ -5,4 +5,5 @@ This command starts the development HTTP server that angular-cli has installed a
 configured to work with the Angular development tools
 
 ***
-
+## Starting the web service in VISUAL STUDIO CODE
+npm run json
