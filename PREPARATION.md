@@ -29,6 +29,9 @@ https://github.com/LebdaSCIA/DependencyHellSCIA
 I recomend	
 ## https://desktop.github.com/	
 
+## 6) Update libraries
+## npm install
+
 SEE
 ## https://docs.google.com/spreadsheets/d/1whfDiBFiQoWA-suHY35PNqmbg4cxg3Y0_er1DbDwM_I/edit#gid=0									
 											
